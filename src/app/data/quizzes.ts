@@ -11,11 +11,14 @@ export const QUIZZES: Quiz[] = [
         id: 'q1_1',
         question: "Who created JavaScript and in what year?",
         questionKa: "ვინ შექმნა JavaScript და რომელ წელს?",
+        questionRu: "Кто создал JavaScript и в каком году?",
         options: ["Tim Berners-Lee, 1991","Brendan Eich, 1995","James Gosling, 1995","Guido van Rossum, 1991"],
-        optionsKa: ["ტიმ ბერნერს-ლი, 1991","ბრენდან აიკი, 1995","ჯეიმს გოსლინგი, 1995","გვიდო ვან როსუმი, 1991"],
+        optionsKa: ["ტიმ ბერნერს-ლი, 1991","ბრენდან აიხი, 1995","ჯეიმს გოსლინგი, 1995","გვიდო ვან როსუმი, 1991"],
+        optionsRu: ["Тим Бернерс-Ли, 1991","Брендан Айх, 1995","Джеймс Гослинг, 1995","Гвидо ван Россум, 1991"],
         correctIndex: 1,
         explanation: "Brendan Eich created JavaScript in 1995 at Netscape in just 10 days.",
-        explanationKa: "ბრენდან აიკმა შექმნა JavaScript 1995 წელს Netscape-ში სულ რაღაც 10 დღეში."
+        explanationKa: "ბრენდან აიხმა შექმნა JavaScript 1995 წელს Netscape-ში სულ რაღაც 10 დღეში.",
+        explanationRu: "Брендан Айх создал JavaScript в 1995 году в компании Netscape всего за 10 дней."
       },
       {
         id: 'q1_2',

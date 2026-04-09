@@ -13,13 +13,13 @@ export function chapterText(
   const ch = CHAPTERS.find(c => c.id === chapterId);
   if (!ch) return '';
 
-  const kaField = `${field}Ka` as keyof typeof ch;
+  const langField = lang === 'en' ? field : (`${field}${lang.charAt(0).toUpperCase()}${lang.slice(1)}` as keyof typeof ch);
 
-  if (lang === 'ka' && ch[kaField] != null) {
-    return ch[kaField] as string | string[];
+  if (ch[langField] != null) {
+    return ch[langField] as string | string[];
   }
 
-  // For en and any other language, fall back to the English field
+  // Fallback to English field
   const val = ch[field as keyof typeof ch];
   return (val as string | string[]) ?? '';
 }

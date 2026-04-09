@@ -1,11 +1,11 @@
 {
-  "name": "PsyLearn – Psychology & Life",
-  "short_name": "PsyLearn",
-  "description": "Interactive psychology learning platform based on Zimbardo's Psychology and Life.",
+  "name": "The Living Word — Orthodox NT Study",
+  "short_name": "Living Word",
+  "description": "Orthodox New Testament study platform with Patristic commentary, Greek vocabulary, and liturgical context.",
   "start_url": "/",
   "display": "standalone",
-  "background_color": "#1a1a2e",
-  "theme_color": "#1a1a2e",
+  "background_color": "#F5EFE0",
+  "theme_color": "#2C375C",
   "icons": [
     {
       "src": "icons/icon-192.png",

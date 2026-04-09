@@ -4,9 +4,11 @@
 <!-- Main navigation bar -->
 <nav class="navbar" role="navigation" aria-label="Main navigation">
   <div class="nav-container">
+
+    <!-- Logo -->
     <a routerLink="/" class="nav-logo" (click)="closeMenu()">
-      <span class="logo-icon"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><rect x="2" y="16" width="4" height="6" rx="1" fill="#3b82f6"/><rect x="7.5" y="11" width="4" height="11" rx="1" fill="#60a5fa"/><rect x="13" y="6" width="4" height="16" rx="1" fill="#3b82f6"/><rect x="18" y="1" width="4" height="21" rx="1" fill="#60a5fa"/></svg></span>
-      <span class="logo-text">STEP<span class="logo-accent">Learn</span></span>
+      <span class="logo-mark" aria-hidden="true">✠</span>
+      <span class="logo-text">The <span class="logo-accent">Living</span> Word</span>
     </a>
 
     <!-- Navigation links -->
@@ -15,36 +17,35 @@
         <a routerLink="/dashboard" routerLinkActive="active" (click)="closeMenu()">{{ langService.t('nav.dashboard') }}</a>
       }
 
-      <!-- Learn dropdown -->
+      <!-- Scripture dropdown -->
       <div class="nav-dropdown">
         <button class="nav-drop-btn" type="button">
-          {{ langService.t('nav.learn') }}
+          {{ langService.t('nav.scripture') }}
           <iconify-icon icon="mdi:chevron-down" width="14" height="14"></iconify-icon>
         </button>
         <div class="nav-drop-menu">
-          <a routerLink="/chapters" routerLinkActive="active" (click)="closeMenu()">{{ langService.t('nav.chapters') }}</a>
+          <a routerLink="/books" routerLinkActive="active" (click)="closeMenu()">{{ langService.t('nav.books') }}</a>
           <a routerLink="/flashcards" routerLinkActive="active" (click)="closeMenu()">{{ langService.t('nav.flashcards') }}</a>
+          <a routerLink="/memory-game" routerLinkActive="active" (click)="closeMenu()">{{ langService.t('nav.memoryGame') }}</a>
           <a routerLink="/notes" routerLinkActive="active" (click)="closeMenu()">{{ langService.t('nav.notes') }}</a>
-          <a routerLink="/playground" routerLinkActive="active" (click)="closeMenu()">{{ langService.t('nav.playground') }}</a>
         </div>
       </div>
 
-      <!-- Explore dropdown -->
+      <!-- Tradition dropdown -->
       <div class="nav-dropdown">
         <button class="nav-drop-btn" type="button">
-          {{ langService.t('nav.explore') }}
+          {{ langService.t('nav.tradition') }}
           <iconify-icon icon="mdi:chevron-down" width="14" height="14"></iconify-icon>
         </button>
         <div class="nav-drop-menu">
-          <a routerLink="/facts" routerLinkActive="active" (click)="closeMenu()">{{ langService.t('nav.facts') }}</a>
-          <a routerLink="/psychologists" routerLinkActive="active" (click)="closeMenu()">{{ langService.t('nav.psychologists') }}</a>
-          <a routerLink="/stories" routerLinkActive="active" (click)="closeMenu()">{{ langService.t('nav.stories') }}</a>
+          <a routerLink="/fathers" routerLinkActive="active" (click)="closeMenu()">{{ langService.t('nav.fathers') }}</a>
+          <a routerLink="/parables" routerLinkActive="active" (click)="closeMenu()">{{ langService.t('nav.parables') }}</a>
+          <a routerLink="/glossary" routerLinkActive="active" (click)="closeMenu()">{{ langService.t('nav.glossary') }}</a>
         </div>
       </div>
 
-      <a routerLink="/memory-game" routerLinkActive="active" (click)="closeMenu()">{{ langService.t('nav.memoryGame') }}</a>
+      <a routerLink="/calendar" routerLinkActive="active" (click)="closeMenu()">{{ langService.t('nav.calendar') }}</a>
       <a routerLink="/contact" routerLinkActive="active" (click)="closeMenu()">{{ langService.t('nav.contact') }}</a>
-      <a routerLink="/faq" routerLinkActive="active" (click)="closeMenu()">FAQ</a>
 
       @if (auth.isLoggedIn()) {
         @if (auth.isAdmin()) {
@@ -62,7 +63,7 @@
           <button class="btn btn-ghost" (click)="auth.logout(); closeMenu()"><iconify-icon icon="mdi:logout" width="16" height="16" style="vertical-align: -0.15em; margin-right: 0.3rem"></iconify-icon>{{ langService.t('nav.logout') }}</button>
         } @else {
           <a routerLink="/login" class="btn btn-ghost" (click)="closeMenu()"><iconify-icon icon="mdi:login" width="16" height="16" style="vertical-align: -0.15em; margin-right: 0.3rem"></iconify-icon>{{ langService.t('nav.login') }}</a>
-          <a routerLink="/register" class="btn btn-accent" (click)="closeMenu()"><iconify-icon icon="mdi:account-plus-outline" width="16" height="16" style="vertical-align: -0.15em; margin-right: 0.3rem"></iconify-icon>{{ langService.t('nav.signUp') }}</a>
+          <a routerLink="/register" class="btn btn-gold" (click)="closeMenu()"><iconify-icon icon="mdi:account-plus-outline" width="16" height="16" style="vertical-align: -0.15em; margin-right: 0.3rem"></iconify-icon>{{ langService.t('nav.signUp') }}</a>
         }
       </div>
     </div>
@@ -143,13 +144,10 @@
       <!-- Left: Brand + tagline -->
       <div class="footer-brand-col">
         <a routerLink="/" class="footer-logo">
-          <span class="footer-logo-mark">
-            <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><rect x="2" y="16" width="4" height="6" rx="1" fill="#3b82f6"/><rect x="7.5" y="11" width="4" height="11" rx="1" fill="#60a5fa"/><rect x="13" y="6" width="4" height="16" rx="1" fill="#3b82f6"/><rect x="18" y="1" width="4" height="21" rx="1" fill="#60a5fa"/></svg>
-          </span>
-          <span class="footer-logo-text">STEP<span style="color: var(--color-accent)">Learn</span></span>
+          <span class="footer-logo-mark" aria-hidden="true">✠</span>
+          <span class="footer-logo-text">The <span style="color: var(--color-gold)">Living</span> Word</span>
         </a>
         <p class="footer-tagline">{{ langService.t('footer.brand') }}</p>
-        <p style="font-size: 0.75rem; color: var(--color-text-muted); margin-top: 0.25rem;">Powered by STEP IT Academy</p>
         <div class="footer-social">
           <a routerLink="/contact" class="footer-social-link" aria-label="Contact us">
             <iconify-icon icon="mdi:email-outline" width="18" height="18"></iconify-icon>
@@ -160,19 +158,18 @@
       <!-- Navigation columns -->
       <nav class="footer-nav" aria-label="Footer navigation">
         <div class="footer-nav-col">
-          <h3>{{ langService.t('footer.learn') }}</h3>
-          <a routerLink="/chapters">{{ langService.t('nav.chapters') }}</a>
+          <h3>{{ langService.t('footer.scripture') }}</h3>
+          <a routerLink="/books">{{ langService.t('nav.books') }}</a>
           <a routerLink="/flashcards">{{ langService.t('nav.flashcards') }}</a>
           <a routerLink="/memory-game">{{ langService.t('nav.memoryGame') }}</a>
           <a routerLink="/notes">{{ langService.t('nav.notes') }}</a>
-          <a routerLink="/playground">{{ langService.t('nav.playground') }}</a>
         </div>
         <div class="footer-nav-col">
-          <h3>{{ langService.t('footer.discover') }}</h3>
-          <a routerLink="/facts">{{ langService.t('nav.facts') }}</a>
-          <a routerLink="/psychologists">{{ langService.t('nav.psychologists') }}</a>
-          <a routerLink="/stories">{{ langService.t('nav.stories') }}</a>
-          <a routerLink="/achievements">{{ langService.t('nav.achievements') }}</a>
+          <h3>{{ langService.t('footer.tradition') }}</h3>
+          <a routerLink="/fathers">{{ langService.t('nav.fathers') }}</a>
+          <a routerLink="/parables">{{ langService.t('nav.parables') }}</a>
+          <a routerLink="/glossary">{{ langService.t('nav.glossary') }}</a>
+          <a routerLink="/calendar">{{ langService.t('nav.calendar') }}</a>
         </div>
         <div class="footer-nav-col">
           <h3>{{ langService.t('footer.connect') }}</h3>
@@ -186,7 +183,7 @@
 
     <!-- Bottom strip -->
     <div class="footer-strip">
-      <span class="footer-copy">&copy; 2025 STEP IT Academy — JSLearn</span>
+      <span class="footer-copy">&copy; 2025 The Living Word — Orthodox New Testament Study Platform</span>
       <span class="footer-dot" aria-hidden="true"></span>
       <span class="footer-made">
         {{ langService.t('footer.madeWith') }}

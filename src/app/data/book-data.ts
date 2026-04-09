@@ -1,5 +1,5 @@
 /**
- * Barrel re-export for JSLearn data.
+ * Barrel re-export for The Living Word data.
  * Data is split into thematic files for maintainability.
  */
 export * from './types';
